@@ -1,0 +1,11 @@
+[workspace]
+resolver = "2"
+members = [
+    "contracts/payroll",
+    "contracts/escrow",
+    "contracts/compliance",
+    "crates/types",
+]
+
+[workspace.dependencies]
+soroban-sdk = { version = "21.0.0", features = ["testutils"] }

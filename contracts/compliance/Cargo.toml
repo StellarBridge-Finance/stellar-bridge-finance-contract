@@ -1,0 +1,11 @@
+[package]
+name = "compliance"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+soroban-sdk = { workspace = true }
+types = { path = "../../crates/types" }
+
+[lib]
+crate-type = ["cdylib", "rlib"]
